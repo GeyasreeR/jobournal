@@ -1,5 +1,6 @@
 {
   "expo": {
+    "scheme": "jobournal",
     "name": "Jobournal",
     "slug": "Jobournal",
     "version": "1.0.0",
@@ -20,6 +21,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }
